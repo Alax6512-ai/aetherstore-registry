@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "AetherStore",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-26T15:07:03Z",
+  "updatedAt": "2026-12-26T15:53:04Z",
   "apps": [
     {
       "packageName": "com.aetherstore.app",
@@ -301,13 +301,13 @@
       "shortDescription": "Movies and series streaming with instant-play failover, skip plugins, subtitles, and offline library.",
       "description": "VeloStream is a cinema-grade movies and series storefront built around speed, reliability, and extensibility. Browse featured releases, trending films, and top-rated series with crisp poster artwork, ratings, and release metadata.\n\nInstant-play failover keeps streams starting smoothly across multiple sources, while community-style addon support unlocks subtitle providers, skip-segment plugins, and rich catalogs from Cinemeta and beyond.\n\nSave titles to your watchlist, track persistent watch history across episodes, stream over your local network, and manage downloads inside your offline library.",
       "category": "Entertainment",
-      "versionCode": 3,
-      "versionName": "1.2",
+      "versionCode": 4,
+      "versionName": "1.3",
       "minSdk": 24,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/velostream-v1.2/velostream-v1.2.apk",
-      "sha256": "b73c28c327ed63d96e60cbf5f991d5ec506d8d9ebdec47e1a20275cd33dbb5e1",
-      "sizeBytes": 22096355,
-      "changelog": "fix(lan): pure-JDK ServerSocket + RFC 6455 WS matching Attendify blueprint v1.2",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/velostream-v1.3/velostream-v1.3.apk",
+      "sha256": "560f2cacccf0cb4e7919471cfb5441cd4d4a532aa4c52d2daa8f42ccc1d80784",
+      "sizeBytes": 22096931,
+      "changelog": "fix(lan): exact copy of Attendify LAN infrastructure for VeloStream v1.3",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.ACCESS_WIFI_STATE",
@@ -324,7 +324,7 @@
         "com.aistudio.velostream.kxrqpm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-26T14:40:51Z",
+      "updatedAt": "2026-12-26T15:53:04Z",
       "developer": "Alax6512-ai",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_1.png",
