@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "AetherStore",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-26T15:03:17Z",
+  "updatedAt": "2026-12-26T15:07:03Z",
   "apps": [
     {
       "packageName": "com.aetherstore.app",
@@ -10,13 +10,13 @@
       "shortDescription": "Self-hosted Android app store with editorial discovery, resumable downloads, and SHA-256 verification.",
       "description": "AetherStore is a modern open-source Android app store client powered by GitHub-hosted manifests, completely redesigned around a refined Material 3 Expressive storefront.\n\nBrowse featured releases through a full-bleed spotlight carousel, explore category-filtered editorial app rows with tabular metadata, and dive into full Play Store-style app detail pages featuring collapsing top bars, quick-stats strips, snap-scrolling screenshot showcases, and pinch-to-zoom full-screen lightboxes.\n\nUnder the hood, AetherStore delivers resumable HTTP Range foreground downloads, exact byte-size and SHA-256 integrity checks before install, PackageInstaller Session API installs, multi-repository management, and instant theme switching between Refined Dark and Pure Light.",
       "category": "Utilities",
-      "versionCode": 3,
-      "versionName": "1.2.0",
+      "versionCode": 4,
+      "versionName": "1.2.1",
       "minSdk": 26,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/aetherstore-v1.2.0/aetherstore-v1.2.0.apk",
-      "sha256": "9b5eafff6f2d26a764c7da5cc61da43bae6961c3e2680f4c31bec43747c673a3",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/aetherstore-v1.2.1/aetherstore-v1.2.1.apk",
+      "sha256": "837f47d3ac602f543643dbea91ca64c80d6858a808d03555ce5bfc67a4d283e3",
       "sizeBytes": 12902097,
-      "changelog": "feat: global Coil ImageLoader, real app icons, stability audit v1.2.0",
+      "changelog": "fix(ui): hide default repository toggle and URL in Settings and About v1.2.1",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.FOREGROUND_SERVICE",
@@ -29,7 +29,7 @@
         "com.aetherstore.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-26T13:43:50Z",
+      "updatedAt": "2026-12-26T15:07:03Z",
       "developer": "Alax6512-ai",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_1.png",
