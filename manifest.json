@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "AetherStore",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-26T11:40:42Z",
+  "updatedAt": "2026-12-26T11:41:33Z",
   "apps": [
     {
       "packageName": "com.aetherstore.app",
@@ -32,6 +32,34 @@
       ],
       "featured": false,
       "updatedAt": "2026-12-26T11:40:26Z",
+      "developer": "Alax6512-ai"
+    },
+    {
+      "packageName": "com.aistudio.attendance.pxrqwz",
+      "name": "Attendify",
+      "shortDescription": "Offline attendance tracking, warning flags, matrix marking, and PDF/Excel defaulter notices.",
+      "description": "Attendify is an offline-first attendance tracking and group management app featuring 3-tier low attendance warning flags, 1-click Defaulter Notice PDF and Excel export, matrix batch marking, and student analytics.",
+      "category": "Productivity",
+      "versionCode": 3,
+      "versionName": "3.0",
+      "minSdk": 24,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/attendify-v3.0/attendify-v3.0.apk",
+      "sha256": "022feb4e3dca1e3c93dc01c439a5942667420edc54d5b5db58d4f90bbf566639",
+      "sizeBytes": 55736842,
+      "iconUrl": "",
+      "screenshots": [],
+      "changelog": "fix(ci): use preinstalled Android SDK instead of removed tools package",
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+        "android.permission.INTERNET",
+        "android.permission.POST_NOTIFICATIONS",
+        "com.aistudio.attendance.pxrqwz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "featured": false,
+      "updatedAt": "2026-12-26T11:41:33Z",
       "developer": "Alax6512-ai"
     },
     {
