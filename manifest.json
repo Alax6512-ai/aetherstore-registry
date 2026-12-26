@@ -2,6 +2,37 @@
   "schemaVersion": 1,
   "repoName": "AetherStore",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-26T11:24:42Z",
-  "apps": []
+  "updatedAt": "2026-12-26T11:40:26Z",
+  "apps": [
+    {
+      "packageName": "com.aetherstore.app",
+      "name": "AetherStore",
+      "shortDescription": "Self-hosted, glassmorphic Android app store with resumable downloads and SHA-256 verification.",
+      "description": "AetherStore is a modern open-source Android app store client powered by GitHub-hosted manifests, featuring resumable foreground downloads, exact SHA-256 verification, PackageInstaller session installs, and multi-repository discovery.",
+      "category": "Utilities",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 26,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/aetherstore-v1.0.0/aetherstore-v1.0.0.apk",
+      "sha256": "fe7e4cfc7359131d96ddeefd1f5ddc14d787dd9565357a9ddd814247af43142e",
+      "sizeBytes": 12866137,
+      "iconUrl": "",
+      "screenshots": [],
+      "changelog": "fix(ci): use preinstalled Android SDK instead of removed tools package",
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+        "android.permission.INTERNET",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.QUERY_ALL_PACKAGES",
+        "android.permission.REQUEST_DELETE_PACKAGES",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "com.aetherstore.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "featured": false,
+      "updatedAt": "2026-12-26T11:40:26Z",
+      "developer": "Alax6512-ai"
+    }
+  ]
 }
