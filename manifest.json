@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "AetherStore",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-26T14:40:51Z",
+  "updatedAt": "2026-12-26T14:40:57Z",
   "apps": [
     {
       "packageName": "com.aetherstore.app",
@@ -211,13 +211,13 @@
       "shortDescription": "Futuristic Live TV & IPTV player with auto-failover, EPG guide, Multi-View, and LAN Remote Pad.",
       "description": "PulseTV is a futuristic Live TV and IPTV player featuring auto-updating M3U and Xtream Codes playlists, XMLTV EPG guide, Multi-View split-screen playback, automatic dead-channel failover, built-in Ktor LAN restreaming server with live connected devices monitor, and a full-screen mobile Remote Control Pad with virtual cursor, D-Pad, and live keyboard.",
       "category": "Media",
-      "versionCode": 1,
-      "versionName": "1.0",
+      "versionCode": 2,
+      "versionName": "1.1",
       "minSdk": 24,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/pulsetv-v1.0/pulsetv-v1.0.apk",
-      "sha256": "e2586931f3d515a1e0d108b3e94fb17000adcd47bb58bfa3994200f0a310b672",
-      "sizeBytes": 21244691,
-      "changelog": "feat: initial PulseTV release with stability audit and remote pad",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/pulsetv-v1.1/pulsetv-v1.1.apk",
+      "sha256": "357f6f3d5d48237a22824bf55ddf1fb9cbce5022f88544239efcc6c57d5db4db",
+      "sizeBytes": 20252997,
+      "changelog": "fix(lan): pure-JDK ServerSocket + RFC 6455 WS matching Attendify blueprint v1.1",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.ACCESS_WIFI_STATE",
@@ -231,7 +231,7 @@
         "com.aistudio.pulsetv.krmxvp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-26T13:43:28Z",
+      "updatedAt": "2026-12-26T14:40:57Z",
       "developer": "Alax6512-ai",
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/pulsetv.png",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_1.png",
