@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T12:53:28Z",
+  "updatedAt": "2026-12-28T13:13:27Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -45,6 +45,39 @@
         "Instant Luminous Dark and crisp Light theme switching"
       ],
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/attendify.png?v=novus5"
+    },
+    {
+      "packageName": "com.novuslabs.arcade",
+      "name": "Novus Arcade",
+      "shortDescription": "6 offline 60fps neon arcade classics with synth SFX, haptics & local high scores.",
+      "description": "Novus Arcade packs 6 handcrafted neon-obsidian arcade classics into one ultra-light, ad-free Android app: Block Drop, Cyber Snake, Starfall Shooter, Brick Breaker, Pulse 2048, and Flappy Orb. Enjoy buttery 60fps rendering, responsive touch controls, particle bursts, procedural synth audio, haptics, and persistent local high scores.",
+      "category": "Games",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 26,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-arcade-v1.0.0/novus-arcade-v1.0.0.apk",
+      "sha256": "",
+      "sizeBytes": 0,
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-arcade.png?v=novus1",
+      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-arcade/screen_1.png?v=real1",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-arcade/screen_1.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-arcade/screen_2.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-arcade/screen_3.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-arcade/screen_4.png?v=real1"
+      ],
+      "features": [
+        "6 playable classics: Block Drop, Cyber Snake, Starfall, Brick Breaker, 2048 & Flappy Orb",
+        "60fps neon particle effects with smooth touch & swipe controls",
+        "Procedural AudioTrack synth SFX with toggleable haptics",
+        "100% offline with local high scores & zero ads"
+      ],
+      "changelog": "Initial release of Novus Arcade v1.0.0 by Novus Labs",
+      "permissions": [],
+      "featured": true,
+      "updatedAt": "2026-12-28T13:13:27Z",
+      "developer": "Novus Labs",
+      "patches": []
     },
     {
       "packageName": "com.aistudio.bridgenet.kpxvqr",
@@ -250,6 +283,39 @@
       "patches": []
     },
     {
+      "packageName": "com.novuslabs.gallery",
+      "name": "Novus Gallery",
+      "shortDescription": "Ultra-smooth obsidian photo & video gallery with editor, AES-256 vault & storage cleaner.",
+      "description": "Novus Gallery is an ad-free, privacy-first Android photo and video gallery by Novus Labs featuring date-grouped media timelines, smart albums, Media3 video & pinch-to-zoom viewer, EXIF inspection, hardware-locked AES-256-GCM biometric Privacy Vault, duplicate/large-file cleaner, and batch JPEG/WebP compressor.",
+      "category": "Media",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 26,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-gallery-v1.0.0/novus-gallery-v1.0.0.apk",
+      "sha256": "",
+      "sizeBytes": 0,
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-gallery.png?v=novus1",
+      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-gallery/screen_1.png?v=real1",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-gallery/screen_1.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-gallery/screen_2.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-gallery/screen_3.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-gallery/screen_4.png?v=real1"
+      ],
+      "features": [
+        "Date-grouped media timelines, smart albums & pinch-to-zoom viewer",
+        "Media3 ExoPlayer video playback & EXIF metadata sheet",
+        "Hardware-locked AES-256-GCM biometric Privacy Vault",
+        "Duplicate/large-file cleaner & batch JPEG/WebP compressor"
+      ],
+      "changelog": "Initial release of Novus Gallery v1.0.0 by Novus Labs",
+      "permissions": [],
+      "featured": true,
+      "updatedAt": "2026-12-28T13:13:27Z",
+      "developer": "Novus Labs",
+      "patches": []
+    },
+    {
       "packageName": "com.aistudio.pulseaura.xkmqz",
       "name": "Novus Music",
       "shortDescription": "Curated live mixes, studio sessions, synced lyrics, and offline music discovery.",
@@ -304,6 +370,72 @@
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/pulseaura.png?v=novus6"
     },
     {
+      "packageName": "com.novuslabs.party",
+      "name": "Novus Party",
+      "shortDescription": "5 offline board & party games: Ludo, Snakes & Ladders, Connect 4, Checkers & Tic-Tac-Toe.",
+      "description": "Gather around one phone, play solo against smart AI bots, or link friends over Wi-Fi LAN QR rooms. Novus Party brings Ludo, Snakes & Ladders, Connect 4, Checkers, and Tic-Tac-Toe together in a rich obsidian-and-gold interface with animated dice rolls, capture bursts, victory podiums, and procedural audio.",
+      "category": "Games",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 26,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-party-v1.0.0/novus-party-v1.0.0.apk",
+      "sha256": "",
+      "sizeBytes": 0,
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-party.png?v=novus1",
+      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-party/screen_1.png?v=real1",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-party/screen_1.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-party/screen_2.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-party/screen_3.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-party/screen_4.png?v=real1"
+      ],
+      "features": [
+        "5 full games: Ludo, Snakes & Ladders, Connect 4, Checkers & Tic-Tac-Toe",
+        "2–4P Pass-and-Play, smart Minimax AI bots & LAN QR Rooms",
+        "Animated 3D-feel dice rolls, sound effects & victory podiums",
+        "100% offline with zero ads, popups or accounts"
+      ],
+      "changelog": "Initial release of Novus Party v1.0.0 by Novus Labs",
+      "permissions": [],
+      "featured": true,
+      "updatedAt": "2026-12-28T13:13:27Z",
+      "developer": "Novus Labs",
+      "patches": []
+    },
+    {
+      "packageName": "com.novuslabs.run",
+      "name": "Novus Run",
+      "shortDescription": "3D OpenGL ES endless 3-lane cyber runner with animated character, trains & hoverboards.",
+      "description": "Novus Run is a high-octane 3D endless runner by Novus Labs built on OpenGL ES. Sprint, jump, roll, and surf between incoming cyber-trains with an articulated animated runner, glowing coin arcs, magnet, jetpack & super sneakers power-ups, hoverboard shields, security drone chases, missions, and a live 3D skin & hoverboard shop.",
+      "category": "Games",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 26,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-run-v1.0.0/novus-run-v1.0.0.apk",
+      "sha256": "",
+      "sizeBytes": 0,
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-run.png?v=novus1",
+      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=real1",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_2.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_3.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_4.png?v=real1"
+      ],
+      "features": [
+        "True OpenGL ES 3D engine with articulated animated runner",
+        "3-lane cyber tracks, moving trains, climbable ramps & overhead barriers",
+        "Jetpack flight, Coin Magnet, Super Sneakers & Hoverboard crash shield",
+        "Unlockable skins, hoverboards, missions & pursuing security drone"
+      ],
+      "changelog": "Initial release of Novus Run v1.0.0 by Novus Labs",
+      "permissions": [],
+      "featured": true,
+      "updatedAt": "2026-12-28T13:13:27Z",
+      "developer": "Novus Labs",
+      "patches": []
+    },
+    {
       "packageName": "com.aetherstore.app",
       "name": "Novus Store",
       "shortDescription": "Self-hosted Android app store with editorial discovery, resumable downloads, and SHA-256 verification.",
@@ -331,13 +463,13 @@
       "updatedAt": "2026-12-28T06:27:16Z",
       "developer": "Novus Labs",
       "screenshots": [
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_1.png?v=novus5",
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_2.png?v=novus5",
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_3.png?v=novus5",
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_4.png?v=novus5",
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_5.png?v=novus5"
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_1.png?v=novus6",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_2.png?v=novus6",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_3.png?v=novus6",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_4.png?v=novus6",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_5.png?v=novus6"
       ],
-      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_2.png?v=novus5",
+      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_1.png?v=novus6",
       "features": [
         "Refined Dark & Pure Light Material 3 Expressive storefront",
         "Full-bleed spotlight carousel, live search, and category chips",
