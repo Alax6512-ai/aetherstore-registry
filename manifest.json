@@ -200,6 +200,41 @@
       "patches": []
     },
     {
+      "packageName": "com.novuslabs.ndm",
+      "name": "Novus Download Manager",
+      "shortDescription": "Ultra-fast download manager with 32-thread segmentation, Wi-Fi+4G bonding, BitTorrent, yt-dlp & HLS sniffer.",
+      "description": "Novus Download Manager (NDM) is an ad-free, offline-first Android download accelerator by Novus Labs featuring 1–32 parallel HTTP Range segments with zero-wait work-stealing, stalled-thread auto-kill, pre-allocated pwrite disk queue, Wi-Fi + Mobile Data multi-network bonding, QR-paired LAN Helper Relay, libtorrent4j BitTorrent/magnet client, universal Share-to-Download yt-dlp + FFmpeg lossless muxing, built-in browser HLS/M3U8 sniffer, DoH DNS, SHA-256 verification, and 7-language RTL support.",
+      "category": "Utilities",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 26,
+      "downloadUrl": "",
+      "sha256": "",
+      "sizeBytes": 0,
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/ndm.png?v=novus1",
+      "bannerUrl": null,
+      "screenshots": [
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/ndm/screen_1.png?v=novus1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/ndm/screen_2.png?v=novus1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/ndm/screen_3.png?v=novus1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/ndm/screen_4.png?v=novus1"
+      ],
+      "features": [
+        "1–32 parallel HTTP Range threads + zero-wait work-stealing",
+        "Wi-Fi + Mobile Data bonding & QR LAN Helper Relay",
+        "libtorrent4j BitTorrent/magnet client with sequential mode",
+        "Universal Share-to-Download yt-dlp + FFmpeg lossless muxing",
+        "Built-in browser HLS/M3U8 parallel segment grabber",
+        "7 languages with Urdu & Arabic RTL support"
+      ],
+      "changelog": "Initial release of Novus Download Manager (NDM)",
+      "permissions": [],
+      "featured": true,
+      "updatedAt": "2026-12-28T12:21:32Z",
+      "developer": "Novus Labs",
+      "patches": []
+    },
+    {
       "packageName": "com.aistudio.pulseaura.xkmqz",
       "name": "Novus Music",
       "shortDescription": "Curated live mixes, studio sessions, synced lyrics, and offline music discovery.",
