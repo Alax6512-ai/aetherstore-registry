@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T13:25:24Z",
+  "updatedAt": "2026-12-28T13:25:56Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -295,8 +295,8 @@
       "versionName": "1.0.0",
       "minSdk": 26,
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-gallery-v1.0.0/novus-gallery-v1.0.0.apk",
-      "sha256": "",
-      "sizeBytes": 0,
+      "sha256": "5d1ba24075a26b0f79f5809826b8d0a4a7039427842286454c3c0c8725888ee5",
+      "sizeBytes": 16062305,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-gallery.png?v=novus1",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-gallery/screen_1.png?v=real1",
       "screenshots": [
@@ -311,10 +311,20 @@
         "Hardware-locked AES-256-GCM biometric Privacy Vault",
         "Duplicate/large-file cleaner & batch JPEG/WebP compressor"
       ],
-      "changelog": "Initial release of Novus Gallery v1.0.0 by Novus Labs",
-      "permissions": [],
+      "changelog": "feat: initial release of Novus Gallery v1.0.0 by Novus Labs",
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "com.novuslabs.gallery.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
       "featured": true,
-      "updatedAt": "2026-12-28T13:13:27Z",
+      "updatedAt": "2026-12-28T13:25:56Z",
       "developer": "Novus Labs",
       "patches": []
     },
