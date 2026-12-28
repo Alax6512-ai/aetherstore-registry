@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T06:28:48Z",
+  "updatedAt": "2026-12-28T06:32:01Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -158,13 +158,13 @@
       "shortDescription": "Curated live mixes, studio sessions, synced lyrics, and offline music discovery.",
       "description": "PulseAura blends editorial music discovery with rich live playback controls in a dark, responsive audio experience. Explore curated Pulse Mixes, live radio stations, ambient soundscapes, and high-energy 120+ BPM sets right from your personalized home feed.\n\nSwitch seamlessly from the mini player into the full Now Playing view, organize playlists in your library, and keep playback controls effortlessly accessible with Dynamic Island overlay support whenever you minimize the app.\n\nConnect with friends nearby using JAM and built-in offline P2P chat to share what you are listening to in real time.",
       "category": "Music & Audio",
-      "versionCode": 5,
-      "versionName": "3.2",
+      "versionCode": 6,
+      "versionName": "3.3",
       "minSdk": 24,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/pulseaura-v3.2/pulseaura-v3.2.apk",
-      "sha256": "c8ca69eb34d919a78fb8ddcecec2430ba3753090c8fdbc22c0e7f7104c189c10",
-      "sizeBytes": 20648795,
-      "changelog": "fix(lan): ForegroundService + open LAN GET / + port range matching Attendify v3.2",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/pulseaura-v3.3/pulseaura-v3.3.apk",
+      "sha256": "ef56ad5dd7e200bdaf9a522b390dc8763b931fe107c2348e287b9536e1fdcf61",
+      "sizeBytes": 20659503,
+      "changelog": "fix(brand): clean single-string brand replacements (v3.3)",
       "permissions": [
         "android.permission.ACCESS_FINE_LOCATION",
         "android.permission.ACCESS_NETWORK_STATE",
@@ -187,7 +187,7 @@
         "com.aistudio.pulseaura.xkmqz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-26T14:46:08Z",
+      "updatedAt": "2026-12-28T06:32:01Z",
       "developer": "Novus Labs",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_1.png",
