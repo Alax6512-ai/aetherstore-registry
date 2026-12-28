@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T14:59:14Z",
+  "updatedAt": "2026-12-28T15:19:41Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -325,6 +325,42 @@
       ],
       "featured": true,
       "updatedAt": "2026-12-28T13:25:56Z",
+      "developer": "Novus Labs",
+      "patches": []
+    },
+    {
+      "packageName": "com.novuslabs.measure",
+      "name": "Novus Measure",
+      "shortDescription": "AR 3D tape measure, offline unit converter, dual-mode spirit level & calibrated ruler.",
+      "description": "Novus Measure by Novus Labs is a 100% offline precision measurement toolkit. Measure real-world lengths and polygon areas with Google ARCore, convert across 7 unit categories including Pakistan Marla & Kanal standards, check surfaces with a dual-mode Bubble Level, and measure small objects with an on-screen calibrated ruler.",
+      "category": "Utilities",
+      "versionCode": 0,
+      "versionName": "1.0.0",
+      "minSdk": 26,
+      "downloadUrl": "",
+      "sha256": "",
+      "sizeBytes": 0,
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-measure.png?v=novus1",
+      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_2.png?v=real1",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_1.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_2.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_3.png?v=real1",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_4.png?v=real1"
+      ],
+      "features": [
+        "Google ARCore 3D line, area & rectangle measuring with close-up ruler",
+        "7-category offline converter with fractional ft/in & Pakistan Marla/Kanal",
+        "Dual-mode spirit bubble level (Flat & Vertical) with zero calibration",
+        "DPI-calibrated on-screen ruler (85.6 mm card guide) & Room photo gallery"
+      ],
+      "changelog": "Initial release v1.0.0",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.VIBRATE"
+      ],
+      "featured": false,
+      "updatedAt": "2026-12-28T15:19:41Z",
       "developer": "Novus Labs",
       "patches": []
     },
