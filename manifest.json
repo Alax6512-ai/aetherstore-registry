@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T13:25:18Z",
+  "updatedAt": "2026-12-28T13:25:24Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -421,8 +421,8 @@
       "versionName": "1.0.0",
       "minSdk": 26,
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-run-v1.0.0/novus-run-v1.0.0.apk",
-      "sha256": "",
-      "sizeBytes": 0,
+      "sha256": "42ff0c211b9f073deebf0d910cbbb3a894c5b6704c5dcb039cf836a4798d30de",
+      "sizeBytes": 10942334,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-run.png?v=novus1",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=real1",
       "screenshots": [
@@ -437,10 +437,13 @@
         "Jetpack flight, Coin Magnet, Super Sneakers & Hoverboard crash shield",
         "Unlockable skins, hoverboards, missions & pursuing security drone"
       ],
-      "changelog": "Initial release of Novus Run v1.0.0 by Novus Labs",
-      "permissions": [],
+      "changelog": "feat: initial release of Novus Run 3D v1.0.0 by Novus Labs",
+      "permissions": [
+        "android.permission.VIBRATE",
+        "com.novuslabs.run.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
       "featured": true,
-      "updatedAt": "2026-12-28T13:13:27Z",
+      "updatedAt": "2026-12-28T13:25:24Z",
       "developer": "Novus Labs",
       "patches": []
     },
