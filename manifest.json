@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "repoName":  "Novus Store",
     "repoUrl":  "https://github.com/Alax6512-ai/aetherstore-registry",
-    "updatedAt":  "2026-12-28T06:47:42Z",
+    "updatedAt":  "2026-12-28T11:30:53Z",
     "apps":  [
                  {
                      "packageName":  "com.aistudio.attendance.pxrqwz",
@@ -345,6 +345,44 @@
                                       "LAN Web Connect server with Live Connected Devices monitor",
                                       "Full-screen Remote Control Pad (Touchpad, D-Pad \u0026 Search)"
                                   ]
+                 },
+                 {
+                     "packageName":  "com.novuslabs.docs",
+                     "name":  "Novus Docs",
+                     "shortDescription":  "Multi-format PDF/Office/Markdown viewer, ML Kit scanner, converter bridge, biometric vault \u0026 LAN drop.",
+                     "description":  "Novus Docs by Novus Labs is an all-in-one Android document workspace with native PDF, Word, Excel, PowerPoint, Markdown, and archive viewers, ML Kit document scanning \u0026 OCR, offline conversion exports, AES-256 biometric Privacy Vault, and Novus Drop wireless Wi-Fi transfer.",
+                     "category":  "Productivity",
+                     "versionCode":  1,
+                     "versionName":  "1.0",
+                     "minSdk":  24,
+                     "downloadUrl":  "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-docs-v1.0/novus-docs-v1.0.apk",
+                     "sha256":  "",
+                     "sizeBytes":  0,
+                     "iconUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-docs.png?v=novus1",
+                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-docs/screen_1.png?v=novus1",
+                     "screenshots":  [
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-docs/screen_1.png?v=novus1",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-docs/screen_2.png?v=novus1",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-docs/screen_3.png?v=novus1",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-docs/screen_4.png?v=novus1"
+                                     ],
+                     "features":  [
+                                      "Native PDF, Word, Excel, PowerPoint, Markdown \u0026 archive viewers",
+                                      "ML Kit Document Scanner \u0026 Offline OCR text recognition",
+                                      "Offline PDF exports plus smart iLovePDF conversion bridge",
+                                      "Hardware-locked AES-256 biometric Privacy Vault",
+                                      "Novus Drop wireless Wi-Fi browser file transfer"
+                                  ],
+                     "changelog":  "Initial signed v1.0 release of Novus Docs by Novus Labs.",
+                     "permissions":  [
+
+                                     ],
+                     "featured":  true,
+                     "updatedAt":  "2026-12-28T11:30:53Z",
+                     "developer":  "Novus Labs",
+                     "patches":  [
+
+                                 ]
                  }
              ]
 }
