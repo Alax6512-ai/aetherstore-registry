@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T18:40:48Z",
+  "updatedAt": "2026-12-28T18:50:38Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -44,7 +44,7 @@
         "One-click PDF and Excel Defaulter Notice export",
         "Instant Luminous Dark and crisp Light theme switching"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/attendify.png?v=novus5"
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/attendify.png?v=20261229"
     },
     {
       "packageName": "com.novuslabs.arcade",
@@ -58,7 +58,7 @@
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-arcade-v1.0.0/novus-arcade-v1.0.0.apk",
       "sha256": "9e35a1f5e2e9fbe51d989bf4c50a4e6f6a1c493ac414acbdd2f6cca70b86382b",
       "sizeBytes": 6836498,
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-arcade.png?v=novus1",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-arcade.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-arcade/screen_1.png?v=real1",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-arcade/screen_1.png?v=real1",
@@ -140,7 +140,7 @@
         "Built-in optional offline AI assistant tab",
         "No phone numbers, cloud storage, or accounts required"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/bridgenet.png?v=novus4",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/bridgenet.png?v=20261229",
       "patches": []
     },
     {
@@ -155,7 +155,7 @@
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/dastarkhwan-ai-v1.2.1/dastarkhwan-ai-v1.2.1.apk",
       "sha256": "20f6384ca8cc9b737655cf148b608b7ad81d539bf010fb0e335b7182c3f81762",
       "sizeBytes": 19610159,
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/dastarkhwan-ai.png?v=novus3",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/dastarkhwan-ai.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_1.png?v=novus3",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_1.png?v=novus3",
@@ -202,7 +202,7 @@
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-docs-v1.0/novus-docs-v1.0.apk",
       "sha256": "680970f3c8f60f4f3fb1c42449b20de7996ec52c0d852c73e1004d7d8fac7b1c",
       "sizeBytes": 65722920,
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-docs.png?v=novus1",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-docs.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-docs/screen_1.png?v=novus1",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-docs/screen_1.png?v=real2",
@@ -249,7 +249,7 @@
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/ndm-v1.0.1/ndm-v1.0.1.apk",
       "sha256": "599339a0d149eea2939b292f586ee16074b7f8c73f21c08406aa110a874a618c",
       "sizeBytes": 199688921,
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/ndm.png?v=novus1",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/ndm.png?v=20261229",
       "bannerUrl": null,
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/ndm/screen_1.png?v=real2",
@@ -298,7 +298,7 @@
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-gallery-v1.0.0/novus-gallery-v1.0.0.apk",
       "sha256": "5d1ba24075a26b0f79f5809826b8d0a4a7039427842286454c3c0c8725888ee5",
       "sizeBytes": 16062305,
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-gallery.png?v=novus1",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-gallery.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-gallery/screen_1.png?v=real1",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-gallery/screen_1.png?v=real1",
@@ -341,7 +341,7 @@
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-measure-v1.0.0/novus-measure-v1.0.0.apk",
       "sha256": "e37be613d02595f8a7e4114bbd7e34a5af4ed3332e391974680476ca48424bba",
       "sizeBytes": 13369554,
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-measure.png?v=novus1",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-measure.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_2.png?v=real1",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_1.png?v=real1",
@@ -420,7 +420,7 @@
         "Dedicated Search, Shorts, Library, and Settings tabs",
         "Fast background audio service with media notifications"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/pulseaura.png?v=novus6",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/pulseaura.png?v=20261229",
       "patches": []
     },
     {
@@ -435,7 +435,7 @@
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-party-v1.0.0/novus-party-v1.0.0.apk",
       "sha256": "1da1ffe586fceeac532df3e8518157b5d0dd824268ac0fc047d203c7c7371644",
       "sizeBytes": 11562322,
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-party.png?v=novus1",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-party.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-party/screen_1.png?v=real1",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-party/screen_1.png?v=real1",
@@ -474,7 +474,7 @@
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-run-v1.3.0/novus-run-v1.3.0.apk",
       "sha256": "6230e39de692a1bd87cc09e07db7a67b6f54373b0f0a7719c2351ebf031cf886",
       "sizeBytes": 11110534,
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-run.png?v=novus1",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-run.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=v12",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=v13",
@@ -541,7 +541,7 @@
         "Exact byte-size and SHA-256 checksum verification",
         "PackageInstaller Session API installs and multi-repo management"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/aetherstore.png?v=novus5",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/aetherstore.png?v=20261229",
       "patches": []
     },
     {
@@ -591,7 +591,7 @@
         "Dedicated Search, Watchlist, Library, and Addons tabs",
         "Background playback, LAN streaming, and offline downloads"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/velostream.png?v=novus10",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/velostream.png?v=20261229",
       "patches": []
     },
     {
@@ -623,7 +623,7 @@
       "featured": true,
       "updatedAt": "2026-12-28T18:38:19Z",
       "developer": "Novus Labs",
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/pulsetv.png?v=novus4",
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/pulsetv.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_1.png?v=novus4",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_1.png?v=novus4",
