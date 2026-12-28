@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T14:26:42Z",
+  "updatedAt": "2026-12-28T14:32:39Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -427,12 +427,12 @@
       "shortDescription": "3D OpenGL ES endless 3-lane cyber runner with animated character, trains & hoverboards.",
       "description": "Novus Run is a high-octane 3D endless runner by Novus Labs built on OpenGL ES. Sprint, jump, roll, and surf between incoming cyber-trains with an articulated animated runner, glowing coin arcs, magnet, jetpack & super sneakers power-ups, hoverboard shields, security drone chases, missions, and a live 3D skin & hoverboard shop.",
       "category": "Games",
-      "versionCode": 2,
-      "versionName": "1.1.0",
+      "versionCode": 3,
+      "versionName": "1.2.0",
       "minSdk": 26,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-run-v1.1.0/novus-run-v1.1.0.apk",
-      "sha256": "6b474b10a3f17c619fed1928edc92c79367c4076137bb1f179eacfea36535c9a",
-      "sizeBytes": 10958718,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-run-v1.2.0/novus-run-v1.2.0.apk",
+      "sha256": "0ce5dedcdf0da45e4bf5dbf13674012d082d4afac094630ae950215aa097fd23",
+      "sizeBytes": 11022321,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-run.png?v=novus1",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=v12",
       "screenshots": [
@@ -447,13 +447,13 @@
         "Dynamic rainstorm, wet puddle neon reflections & splash ripples",
         "Anti-Gravity Quantum Orb, Quantum Lev board & pursuing security drone"
       ],
-      "changelog": "feat(v1.1.0): PBR metallic shaders, ACES bloom, dynamic rain reflections & Anti-Gravity mechanic",
+      "changelog": "feat(v1.2.0): Blender-sculpted subway trains, hoverboard, tracks, barrier & sphere tower",
       "permissions": [
         "android.permission.VIBRATE",
         "com.novuslabs.run.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-28T14:18:28Z",
+      "updatedAt": "2026-12-28T14:32:39Z",
       "developer": "Novus Labs",
       "patches": []
     },
