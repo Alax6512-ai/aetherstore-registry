@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T06:26:15Z",
+  "updatedAt": "2026-12-28T06:27:16Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -212,13 +212,13 @@
       "shortDescription": "Self-hosted Android app store with editorial discovery, resumable downloads, and SHA-256 verification.",
       "description": "Novus Store by Novus Labs — Android app store with editorial discovery, resumable downloads, SHA-256 verification, and PackageInstaller installs.",
       "category": "Utilities",
-      "versionCode": 4,
-      "versionName": "1.2.1",
+      "versionCode": 5,
+      "versionName": "1.3.0",
       "minSdk": 26,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/aetherstore-v1.2.1/aetherstore-v1.2.1.apk",
-      "sha256": "837f47d3ac602f543643dbea91ca64c80d6858a808d03555ce5bfc67a4d283e3",
-      "sizeBytes": 12902097,
-      "changelog": "fix(ui): hide default repository toggle and URL in Settings and About v1.2.1",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/aetherstore-v1.3.0/aetherstore-v1.3.0.apk",
+      "sha256": "fe73cf41b0d705454c211c3ff432ec8fe015d5ddb7b967a5bd718c270141f741",
+      "sizeBytes": 13033505,
+      "changelog": "fix(brand): clean single-string brand replacements (v1.3.0)",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.FOREGROUND_SERVICE",
@@ -231,7 +231,7 @@
         "com.aetherstore.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-26T15:07:03Z",
+      "updatedAt": "2026-12-28T06:27:16Z",
       "developer": "Novus Labs",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_1.png",
