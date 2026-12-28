@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T11:41:13Z",
+  "updatedAt": "2026-12-28T12:30:43Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -208,9 +208,9 @@
       "versionCode": 1,
       "versionName": "1.0.0",
       "minSdk": 26,
-      "downloadUrl": "",
-      "sha256": "",
-      "sizeBytes": 0,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/ndm-v1.0.0/ndm-v1.0.0.apk",
+      "sha256": "63f0ccd8a203fbd89eca13eb334f6eb655713f462c2bcf9c119741307b0b6a0e",
+      "sizeBytes": 199688749,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/ndm.png?v=novus1",
       "bannerUrl": null,
       "screenshots": [
@@ -227,10 +227,24 @@
         "Built-in browser HLS/M3U8 parallel segment grabber",
         "7 languages with Urdu & Arabic RTL support"
       ],
-      "changelog": "Initial release of Novus Download Manager (NDM)",
-      "permissions": [],
+      "changelog": "feat: initial release of Novus Download Manager (NDM) v1.0.0",
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_NETWORK_STATE",
+        "android.permission.CHANGE_WIFI_STATE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+        "android.permission.INTERNET",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.WAKE_LOCK",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "com.novuslabs.ndm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
       "featured": true,
-      "updatedAt": "2026-12-28T12:21:32Z",
+      "updatedAt": "2026-12-28T12:30:43Z",
       "developer": "Novus Labs",
       "patches": []
     },
