@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T12:45:19Z",
+  "updatedAt": "2026-12-28T12:50:49Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -52,13 +52,13 @@
       "shortDescription": "Zero-server encrypted P2P chat, voice calls, and file sharing over LAN and Bluetooth.",
       "description": "Novus Bridge delivers private, zero-server peer-to-peer communication directly between nearby devices over local Wi-Fi LAN, Wi-Fi Direct, and Bluetooth ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â no phone numbers, cloud accounts, or central directories required.\n\nPair strictly face-to-face using cryptographic QR codes backed by an automatically generated local UUID and ECDH P-256 keypair. Share files instantly with Quick Drop, spin up campus LAN group rooms, or scan nearby devices with BT Radar.\n\nIncludes built-in optional offline AI assistance so you can stay productive even when completely disconnected from the internet.",
       "category": "Network",
-      "versionCode": 4,
-      "versionName": "1.3",
+      "versionCode": 5,
+      "versionName": "1.4",
       "minSdk": 24,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/bridgenet-v1.3/bridgenet-v1.3.apk",
-      "sha256": "cf6ad6c0a148cc3452b30fc6081b53fcccf98debf90a1427a06b0718770805f2",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/bridgenet-v1.4/bridgenet-v1.4.apk",
+      "sha256": "24f42e6c13dfd162f4d5bd5319f9e3376d0c9d531f336330c65d8a6b371f55af",
       "sizeBytes": 70268389,
-      "changelog": "fix(brand): clean single-string brand replacements (v1.3)",
+      "changelog": "fix(branding): update in-app ic_bridgenet_logo to Novus Bridge violet N-shard (v1.4)",
       "permissions": [
         "android.permission.ACCESS_FINE_LOCATION",
         "android.permission.ACCESS_NETWORK_STATE",
@@ -87,7 +87,7 @@
         "com.aistudio.bridgenet.kpxvqr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-28T06:26:15Z",
+      "updatedAt": "2026-12-28T12:50:49Z",
       "developer": "Novus Labs",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_1.png?v=real5",
@@ -104,7 +104,8 @@
         "Built-in optional offline AI assistant tab",
         "No phone numbers, cloud storage, or accounts required"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/bridgenet.png?v=novus4"
+      "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/bridgenet.png?v=novus4",
+      "patches": []
     },
     {
       "packageName": "com.dastarkhwan.app",
