@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T18:50:38Z",
+  "updatedAt": "2026-12-28T18:56:24Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -600,13 +600,13 @@
       "shortDescription": "Futuristic Live TV & IPTV player with auto-failover, EPG guide, Multi-View, and LAN Remote Pad.",
       "description": "Novus TV is a futuristic Live TV and IPTV player featuring auto-updating M3U and Xtream Codes playlists, XMLTV EPG guide, Multi-View split-screen playback, automatic dead-channel failover, built-in Ktor LAN restreaming server with live connected devices monitor, and a full-screen mobile Remote Control Pad with virtual cursor, D-Pad, and live keyboard.",
       "category": "Media",
-      "versionCode": 6,
-      "versionName": "1.4.1",
+      "versionCode": 7,
+      "versionName": "1.4.2",
       "minSdk": 24,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/pulsetv-v1.4.1/pulsetv-v1.4.1.apk",
-      "sha256": "aa4ff036368c7df071f68498d32675651a866f4df6b93d143ea1e110a04adf36",
-      "sizeBytes": 20274529,
-      "changelog": "fix: auto-landscape player, rebrand LAN web portal to Novus TV, add dual-source toggle with opaque proxy",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/pulsetv-v1.4.2/pulsetv-v1.4.2.apk",
+      "sha256": "0dbc2c7a45754c8d818955ef38174dee4a3eee444c4478d3959289700d2c44ec",
+      "sizeBytes": 20274985,
+      "changelog": "fix(web): fit LAN player cleanly in viewport and add visible fullscreen buttons",
       "permissions": [
         "android.permission.ACCESS_LOCAL_NETWORK",
         "android.permission.ACCESS_NETWORK_STATE",
@@ -621,7 +621,7 @@
         "com.aistudio.pulsetv.krmxvp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-28T18:38:19Z",
+      "updatedAt": "2026-12-28T18:56:24Z",
       "developer": "Novus Labs",
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/pulsetv.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_1.png?v=novus4",
