@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T06:27:42Z",
+  "updatedAt": "2026-12-28T06:28:06Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -112,12 +112,12 @@
       "shortDescription": "Bilingual English/Urdu Halal Pakistani recipes, Dawat planner, fridge matcher & LAN Kitchen View.",
       "description": "Dastarkhwan AI is a bilingual English and Urdu (RTL) Pakistani & 100% Halal kitchen companion combining 120+ offline recipes, live web recipe discovery, seasonal produce guidance, and smart weekly meal planning.\n\nMatch dishes from whatever is in your fridge while respecting spice tolerance, dietary toggles (diabetic-friendly, low sodium, low oil, high protein), and excluded ingredients. Scale Dawat feasts from intimate dinners to 500+ guests with a smart cooking timeline handling parallel burners and midnight wrap-around.\n\nSwitch between Desi (Pao/Tola) and Metric (g/kg) units, download optional compact on-device AI chef models (Gemma 3 270M/1B), and beam live recipes and cooking timers to any iPad or PC browser with LAN Kitchen View.",
       "category": "Food & Drink",
-      "versionCode": 2,
-      "versionName": "1.1",
+      "versionCode": 3,
+      "versionName": "1.2",
       "minSdk": 26,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/dastarkhwan-ai-v1.1/dastarkhwan-ai-v1.1.apk",
-      "sha256": "f55bc2d009ae976e44f520c110582949a7f8a2b2247a381a9c3000780dab3545",
-      "sizeBytes": 19680859,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/dastarkhwan-ai-v1.2/dastarkhwan-ai-v1.2.apk",
+      "sha256": "74dda610e1a0fc96f368f0af8600ef379edadd8bd417ede80d8bd392fe57a243",
+      "sizeBytes": 19610159,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/dastarkhwan-ai.png",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_1.png",
       "screenshots": [
@@ -134,7 +134,7 @@
         "Bilingual English (LTR) & Urdu (RTL) with local AI chef models",
         "LAN Kitchen View browser display with live timer & WebSocket sync"
       ],
-      "changelog": "fix(lan): declare and request ACCESS_LOCAL_NETWORK for Android 17 (v1.1)",
+      "changelog": "fix(brand): clean single-string brand replacements (v1.2)",
       "permissions": [
         "android.permission.ACCESS_LOCAL_NETWORK",
         "android.permission.ACCESS_NETWORK_STATE",
@@ -149,7 +149,7 @@
         "com.dastarkhwan.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": true,
-      "updatedAt": "2026-12-26T17:50:07Z",
+      "updatedAt": "2026-12-28T06:28:06Z",
       "developer": "Novus Labs"
     },
     {
