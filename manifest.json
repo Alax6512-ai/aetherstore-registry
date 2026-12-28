@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "repoName":  "Novus Store",
     "repoUrl":  "https://github.com/Alax6512-ai/aetherstore-registry",
-    "updatedAt":  "2026-12-28T06:41:28Z",
+    "updatedAt":  "2026-12-28T06:46:47Z",
     "apps":  [
                  {
                      "packageName":  "com.aistudio.attendance.pxrqwz",
@@ -30,12 +30,12 @@
                      "updatedAt":  "2026-12-28T06:27:36Z",
                      "developer":  "Novus Labs",
                      "screenshots":  [
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_1.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_2.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_3.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_4.png"
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_1.png?v=novus5",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_2.png?v=novus5",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_3.png?v=novus5",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_4.png?v=novus5"
                                      ],
-                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_4.png",
+                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_4.png?v=novus5",
                      "features":  [
                                       "Offline-first course, student, and group management",
                                       "Fast Excel and CSV student roster import",
@@ -90,12 +90,12 @@
                      "updatedAt":  "2026-12-28T06:26:15Z",
                      "developer":  "Novus Labs",
                      "screenshots":  [
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_1.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_2.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_3.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_4.png"
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_1.png?v=novus4",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_2.png?v=novus4",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_3.png?v=novus4",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_4.png?v=novus4"
                                      ],
-                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_2.png",
+                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/bridgenet/screen_2.png?v=novus4",
                      "features":  [
                                       "Zero-server end-to-end encrypted P2P messaging",
                                       "Face-to-face QR pairing with ECDH P-256 keys",
@@ -119,12 +119,12 @@
                      "sha256":  "74dda610e1a0fc96f368f0af8600ef379edadd8bd417ede80d8bd392fe57a243",
                      "sizeBytes":  19610159,
                      "iconUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/dastarkhwan-ai.png?v=novus3",
-                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_1.png",
+                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_1.png?v=novus3",
                      "screenshots":  [
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_1.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_2.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_3.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_4.png"
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_1.png?v=novus3",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_2.png?v=novus3",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_3.png?v=novus3",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/dastarkhwan-ai/screen_4.png?v=novus3"
                                      ],
                      "features":  [
                                       "120+ offline Pakistani \u0026 Halal recipes plus live web sync",
@@ -190,12 +190,12 @@
                      "updatedAt":  "2026-12-28T06:32:01Z",
                      "developer":  "Novus Labs",
                      "screenshots":  [
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_1.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_2.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_3.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_4.png"
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_1.png?v=novus6",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_2.png?v=novus6",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_3.png?v=novus6",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_4.png?v=novus6"
                                      ],
-                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_1.png",
+                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulseaura/screen_1.png?v=novus6",
                      "features":  [
                                       "Curated Pulse Mixes, Live Radio, 120+ BPM, and Ambient feeds",
                                       "Rich Now Playing view with persistent mini player",
@@ -234,13 +234,13 @@
                      "updatedAt":  "2026-12-28T06:27:16Z",
                      "developer":  "Novus Labs",
                      "screenshots":  [
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_1.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_2.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_3.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_4.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_5.png"
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_1.png?v=novus5",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_2.png?v=novus5",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_3.png?v=novus5",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_4.png?v=novus5",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_5.png?v=novus5"
                                      ],
-                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_2.png",
+                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/aetherstore/screen_2.png?v=novus5",
                      "features":  [
                                       "Refined Dark \u0026 Pure Light Material 3 Expressive storefront",
                                       "Full-bleed spotlight carousel, live search, and category chips",
@@ -284,12 +284,12 @@
                      "updatedAt":  "2026-12-28T06:27:42Z",
                      "developer":  "Novus Labs",
                      "screenshots":  [
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_1.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_2.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_3.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_4.png"
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_1.png?v=novus10",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_2.png?v=novus10",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_3.png?v=novus10",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_4.png?v=novus10"
                                      ],
-                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_1.png",
+                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/velostream/screen_1.png?v=novus10",
                      "features":  [
                                       "Featured movie spotlight with trending film and series carousels",
                                       "Instant-play source failover for faster startup",
@@ -330,12 +330,12 @@
                      "updatedAt":  "2026-12-28T06:28:48Z",
                      "developer":  "Novus Labs",
                      "iconUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/pulsetv.png?v=novus4",
-                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_1.png",
+                     "bannerUrl":  "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_1.png?v=novus4",
                      "screenshots":  [
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_1.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_2.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_3.png",
-                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_4.png"
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_1.png?v=novus4",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_2.png?v=novus4",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_3.png?v=novus4",
+                                         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/pulsetv/screen_4.png?v=novus4"
                                      ],
                      "features":  [
                                       "11,500+ live channels synced automatically from iptv-org",
