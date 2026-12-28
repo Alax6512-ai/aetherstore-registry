@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T14:18:28Z",
+  "updatedAt": "2026-12-28T14:26:42Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -434,18 +434,18 @@
       "sha256": "6b474b10a3f17c619fed1928edc92c79367c4076137bb1f179eacfea36535c9a",
       "sizeBytes": 10958718,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-run.png?v=novus1",
-      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=v11",
+      "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=v12",
       "screenshots": [
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=v11",
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_2.png?v=v11",
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_3.png?v=v11",
-        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_4.png?v=v11"
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_1.png?v=v12",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_2.png?v=v12",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_3.png?v=v12",
+        "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-run/screen_4.png?v=v12"
       ],
       "features": [
+        "Blender-sculpted subway trains, hoverboard, striped barriers, rails & sphere tower",
         "PBR metallic shaders, ACES Filmic tone mapping & half-res cyber bloom",
         "Dynamic rainstorm, wet puddle neon reflections & splash ripples",
-        "Anti-Gravity Quantum Orb & Quantum Lev hoverboard with magnetic rings",
-        "3-lane metro trains, ramps, drone chases, skins & missions"
+        "Anti-Gravity Quantum Orb, Quantum Lev board & pursuing security drone"
       ],
       "changelog": "feat(v1.1.0): PBR metallic shaders, ACES bloom, dynamic rain reflections & Anti-Gravity mechanic",
       "permissions": [
