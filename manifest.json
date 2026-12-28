@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T13:22:54Z",
+  "updatedAt": "2026-12-28T13:24:12Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -382,8 +382,8 @@
       "versionName": "1.0.0",
       "minSdk": 26,
       "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-party-v1.0.0/novus-party-v1.0.0.apk",
-      "sha256": "",
-      "sizeBytes": 0,
+      "sha256": "1da1ffe586fceeac532df3e8518157b5d0dd824268ac0fc047d203c7c7371644",
+      "sizeBytes": 11562322,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-party.png?v=novus1",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-party/screen_1.png?v=real1",
       "screenshots": [
@@ -398,10 +398,16 @@
         "Animated 3D-feel dice rolls, sound effects & victory podiums",
         "100% offline with zero ads, popups or accounts"
       ],
-      "changelog": "Initial release of Novus Party v1.0.0 by Novus Labs",
-      "permissions": [],
+      "changelog": "feat: initial release of Novus Party v1.0.0 by Novus Labs",
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.INTERNET",
+        "android.permission.VIBRATE",
+        "com.novuslabs.party.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
       "featured": true,
-      "updatedAt": "2026-12-28T13:13:27Z",
+      "updatedAt": "2026-12-28T13:24:12Z",
       "developer": "Novus Labs",
       "patches": []
     },
