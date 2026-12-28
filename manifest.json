@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T06:27:16Z",
+  "updatedAt": "2026-12-28T06:27:36Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -10,13 +10,13 @@
       "shortDescription": "Offline attendance tracking, warning flags, matrix marking, and PDF/Excel defaulter notices.",
       "description": "Attendify is an offline-first attendance tracking and classroom management suite designed for educators, cohort leads, and team coordinators who need fast, reliable records without cloud lock-in.\n\nBuild courses and student rosters in seconds by importing Excel or CSV spreadsheets, switch between single-tap attendance cards and high-density matrix batch marking, and track participation trends over time with built-in analytics.\n\nThree-tier warning flags automatically surface low-attendance risks, while one-click Defaulter Notice generation exports polished PDF and Excel reports ready to share or archive.",
       "category": "Productivity",
-      "versionCode": 4,
-      "versionName": "3.1",
+      "versionCode": 5,
+      "versionName": "3.2",
       "minSdk": 24,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/attendify-v3.1/attendify-v3.1.apk",
-      "sha256": "d4df2e25f397afc0831452f2998cdebd5b62916f77b869c642a270f86b929086",
-      "sizeBytes": 55788014,
-      "changelog": "feat: stability audit, live LAN devices, remote pad v3.1",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/attendify-v3.2/attendify-v3.2.apk",
+      "sha256": "da22a706a1c8bbdaaf15a36041b5939fdd3a81f6cb9bff1aec72971b056de903",
+      "sizeBytes": 56019608,
+      "changelog": "feat(brand): Attendify by Novus Labs splash and unified icon (v3.2)",
       "permissions": [
         "android.permission.ACCESS_NETWORK_STATE",
         "android.permission.ACCESS_WIFI_STATE",
@@ -27,7 +27,7 @@
         "com.aistudio.attendance.pxrqwz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": false,
-      "updatedAt": "2026-12-26T13:45:42Z",
+      "updatedAt": "2026-12-28T06:27:36Z",
       "developer": "Novus Labs",
       "screenshots": [
         "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/attendify/screen_1.png",
