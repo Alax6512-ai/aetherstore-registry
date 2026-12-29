@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-29T10:09:18Z",
+  "updatedAt": "2026-12-29T10:48:53Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -335,11 +335,11 @@
       "shortDescription": "AR 3D tape measure, offline unit converter, dual-mode spirit level & calibrated ruler.",
       "description": "Novus Measure by Novus Labs is a 100% offline precision measurement toolkit. Measure real-world lengths and polygon areas with Google ARCore, convert across 7 unit categories including Pakistan Marla & Kanal standards, check surfaces with a dual-mode Bubble Level, and measure small objects with an on-screen calibrated ruler.",
       "category": "Utilities",
-      "versionCode": 3,
-      "versionName": "1.0.2",
+      "versionCode": 4,
+      "versionName": "1.1.0",
       "minSdk": 26,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-measure-v1.0.2/novus-measure-v1.0.2.apk",
-      "sha256": "a8bdb5f6b60c456df1ca8eb407184bc368031c8c9d266302ceda2a7d35c3f9f6",
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-measure-v1.1.0/novus-measure-v1.1.0.apk",
+      "sha256": "bf363fd6e26d251624c8e374cb9da9df575c2c10305b5cce70d1abb2e028853b",
       "sizeBytes": 13369558,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-measure.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_2.png?v=real1",
@@ -355,7 +355,7 @@
         "Dual-mode spirit bubble level (Flat & Vertical) with zero calibration",
         "DPI-calibrated on-screen ruler (85.6 mm card guide) & Room photo gallery"
       ],
-      "changelog": "fix(ar): native ARCore anchors, plane-locked raycast, jitter smoothing; verbose bsdiff patch step",
+      "changelog": "fix(ar): run ARCore anchors strictly on GL thread and use camera-facing normal when no Plane hit; upgrade actions to v5",
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.READ_EXTERNAL_STORAGE",
@@ -364,9 +364,15 @@
         "com.novuslabs.measure.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": false,
-      "updatedAt": "2026-12-29T10:09:18Z",
+      "updatedAt": "2026-12-29T10:48:53Z",
       "developer": "Novus Labs",
       "patches": [
+        {
+          "fromVersionCode": 3,
+          "patchUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-measure-v1.1.0/novus-measure-3-to-4.patch",
+          "patchSizeBytes": 3522286,
+          "patchSha256": "1f6627538078156c74b8e51925da871be8d6933e47135e70090cdfb86c1c5cc5"
+        },
         {
           "fromVersionCode": 2,
           "patchUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-measure-v1.0.2/novus-measure-2-to-3.patch",
