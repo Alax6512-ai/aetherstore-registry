@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repoName": "Novus Store",
   "repoUrl": "https://github.com/Alax6512-ai/aetherstore-registry",
-  "updatedAt": "2026-12-28T18:56:24Z",
+  "updatedAt": "2026-12-29T09:12:53Z",
   "apps": [
     {
       "packageName": "com.aistudio.attendance.pxrqwz",
@@ -335,12 +335,12 @@
       "shortDescription": "AR 3D tape measure, offline unit converter, dual-mode spirit level & calibrated ruler.",
       "description": "Novus Measure by Novus Labs is a 100% offline precision measurement toolkit. Measure real-world lengths and polygon areas with Google ARCore, convert across 7 unit categories including Pakistan Marla & Kanal standards, check surfaces with a dual-mode Bubble Level, and measure small objects with an on-screen calibrated ruler.",
       "category": "Utilities",
-      "versionCode": 1,
-      "versionName": "1.0.0",
+      "versionCode": 2,
+      "versionName": "1.0.1",
       "minSdk": 26,
-      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-measure-v1.0.0/novus-measure-v1.0.0.apk",
-      "sha256": "e37be613d02595f8a7e4114bbd7e34a5af4ed3332e391974680476ca48424bba",
-      "sizeBytes": 13369554,
+      "downloadUrl": "https://github.com/Alax6512-ai/aetherstore-registry/releases/download/novus-measure-v1.0.1/novus-measure-v1.0.1.apk",
+      "sha256": "bbe783d1a4241214f2542ac75c52fd3b6a0f9eb545769f96522a1e21fac4a74a",
+      "sizeBytes": 13369558,
       "iconUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/icons/novus-measure.png?v=20261229",
       "bannerUrl": "https://raw.githubusercontent.com/Alax6512-ai/aetherstore-registry/main/screenshots/novus-measure/screen_2.png?v=real1",
       "screenshots": [
@@ -355,7 +355,7 @@
         "Dual-mode spirit bubble level (Flat & Vertical) with zero calibration",
         "DPI-calibrated on-screen ruler (85.6 mm card guide) & Room photo gallery"
       ],
-      "changelog": "feat: initial Novus Measure v1.0.0 with ARCore, converter, bubble level, ruler & CI",
+      "changelog": "fix(ar): enable instant placement and Depth/Point hit-test fallback so surface detection locks reliably",
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.READ_EXTERNAL_STORAGE",
@@ -364,7 +364,7 @@
         "com.novuslabs.measure.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ],
       "featured": false,
-      "updatedAt": "2026-12-28T15:26:15Z",
+      "updatedAt": "2026-12-29T09:12:53Z",
       "developer": "Novus Labs",
       "patches": []
     },
